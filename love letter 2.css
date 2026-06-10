@@ -228,8 +228,39 @@
     margin-left: 50px;
   }
 }
-body {
+/* body {
   background-color: #f0e6f6; /* Soft lavender for a romantic, dreamy feel */
+} */
+body {
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+
+  background-image: url("Phuong1.webp");
+  background-size: cover;
+  background-position: center;
+
+  filter: blur(8px);
+  transform: scale(1);
+
+  z-index: -2;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+
+  background: rgba(255,255,255,0.35);
+
+  z-index: -1;
 }
 
 .envlope-wrapper {
@@ -263,4 +294,85 @@ body {
 .reset button:hover {
   background-color: #d9534f;
   color: #fff;
+}
+
+#countdown-container {
+  text-align: center;
+  margin-top: 20px;
+  font-family: "Dancing Script", cursive;
+}
+
+.countdown-title {
+  font-size: 26px;
+  color: #d9534f;
+}
+
+#countdown {
+  font-size: 36px;
+  font-weight: bold;
+  color: #e60073;
+  margin-top: 10px;
+}
+
+.luck-section {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#luckBtn {
+  background: #ff69b4;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+#luckBtn:hover {
+  transform: scale(1.05);
+}
+
+.luck-section {
+  text-align: center;
+  margin-top: 25px;
+}
+
+#luckBtn {
+  font-family: "Dancing Script", cursive;
+
+  font-size: 32px;      /* to ngang chữ đếm ngược */
+  font-weight: bold;
+
+  padding: 15px 35px;
+
+  background: #ff69b4;
+  color: white;
+
+  border: none;
+  border-radius: 40px;
+
+  cursor: pointer;
+
+  display: inline-block;
+
+  box-shadow: 0 4px 15px rgba(255, 105, 180, 0.4);
+
+  transition: all 0.3s ease;
+}
+
+#luckBtn:hover {
+  transform: scale(1.08);
+}
+
+#luckResult {
+  margin-top: 15px;
+
+  font-family: "Dancing Script", cursive;
+
+  font-size: 36px;      /* bằng hoặc lớn hơn countdown */
+  color: #e60073;
+
+  text-align: center;
 }
